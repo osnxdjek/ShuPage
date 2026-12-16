@@ -1,0 +1,7 @@
+/build/
+/node_modules/
+*.apk
+*.keystore
+javac.*.args
+/local.properties
+.idea/

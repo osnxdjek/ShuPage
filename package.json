@@ -1,0 +1,13 @@
+{
+  "name": "shu9999-reader-regression-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DOM-backed regression tests for the ShuPage Android WebView scripts",
+  "scripts": {
+    "test": "node --test tests/*.test.cjs"
+  },
+  "devDependencies": {
+    "acorn": "^8.15.0",
+    "linkedom": "^0.18.12"
+  }
+}
